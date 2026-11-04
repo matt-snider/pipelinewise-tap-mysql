@@ -238,7 +238,9 @@ def row_to_singer_record(catalog_entry, version, db_column_map, row, time_extrac
             row_to_persist[column_name] = list(val)
 
         elif db_column_type == FIELD_TYPE.JSON:
-            row_to_persist[column_name] = json.dumps(json_bytes_to_string(val))
+            # Emit the parsed value, as the full table and incremental strategies do and as the schema declares
+            # (object or array), rather than a JSON string
+            row_to_persist[column_name] = json_bytes_to_string(val)
 
         elif property_format == 'spatial':
             if val:

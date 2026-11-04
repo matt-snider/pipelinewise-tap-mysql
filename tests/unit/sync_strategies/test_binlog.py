@@ -757,7 +757,7 @@ class TestBinlogSyncStrategy(TestCase):
                                       'c_bool': False,
                                       'c_time': datetime.time(12, 30, 0, 354676),
                                       'c_double': 10000,
-                                      'c_json': '{"a": 1, "b": 2}'
+                                      'c_json': {'a': 1, 'b': 2}
                                   }),
                     RecordMessage(stream='my_db-stream2',
                                   time_extracted=datetime.datetime(2020, 10, 13, 8, 29, 58, tzinfo=pytz.UTC),
@@ -766,7 +766,7 @@ class TestBinlogSyncStrategy(TestCase):
                                       'c_bool': True,
                                       'c_time': datetime.time(12, 30, 0),
                                       'c_double': 10.40,
-                                      'c_json': '[{}, {}]'
+                                      'c_json': [{}, {}]
                                   }),
                     RecordMessage(stream='my_db-stream2',
                                   time_extracted=datetime.datetime(2020, 10, 13, 8, 29, 58, tzinfo=pytz.UTC),
@@ -775,7 +775,7 @@ class TestBinlogSyncStrategy(TestCase):
                                       'c_bool': True,
                                       'c_time': None,
                                       'c_double': -457.10,
-                                      'c_json': 'null'
+                                      'c_json': None
                                   }),
                     RecordMessage(stream='my_db-stream1',
                                   time_extracted=datetime.datetime(2020, 10, 13, 8, 29, 58, tzinfo=pytz.UTC),
@@ -1545,7 +1545,7 @@ class TestBinlogSyncStrategy(TestCase):
                                       'c_bool': False,
                                       'c_time': datetime.time(12, 30, 0, 354676),
                                       'c_double': 10000,
-                                      'c_json': '{"a": 1, "b": 2}'
+                                      'c_json': {'a': 1, 'b': 2}
                                   }),
                     RecordMessage(stream='my_db-stream2',
                                   time_extracted=datetime.datetime(2020, 10, 13, 8, 29, 58, tzinfo=pytz.UTC),
@@ -1554,7 +1554,7 @@ class TestBinlogSyncStrategy(TestCase):
                                       'c_bool': True,
                                       'c_time': datetime.time(12, 30, 0),
                                       'c_double': 10.40,
-                                      'c_json': '[{}, {}]'
+                                      'c_json': [{}, {}]
                                   }),
                     RecordMessage(stream='my_db-stream2',
                                   time_extracted=datetime.datetime(2020, 10, 13, 8, 29, 58, tzinfo=pytz.UTC),
@@ -1563,7 +1563,7 @@ class TestBinlogSyncStrategy(TestCase):
                                       'c_bool': True,
                                       'c_time': None,
                                       'c_double': -457.10,
-                                      'c_json': 'null'
+                                      'c_json': None
                                   }),
                     RecordMessage(stream='my_db-stream1',
                                   time_extracted=datetime.datetime(2020, 10, 13, 8, 29, 58, tzinfo=pytz.UTC),
